@@ -4,25 +4,25 @@ class OpenbaoAuthorizer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.18/openbao-authorizer-v1.0.0-rc.18-darwin-arm64.tar.gz"
-      sha256 "b3d4e8e35451de6595ba96ad49cbec00b1f011d8c671bbd1653b004136b16e3c"
+      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.21/openbao-authorizer-v1.0.0-rc.21-darwin-arm64.tar.gz"
+      sha256 "d8603300418cd1f3a94ea9f57cfffb7aaeb2b80d05f8084ca875e34c16860a73"
     end
 
     on_intel do
-      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.18/openbao-authorizer-v1.0.0-rc.18-darwin-amd64.tar.gz"
-      sha256 "b26b64d43e9103ce1663d055740651e517849ae07ad3766687c9e163844f5009"
+      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.21/openbao-authorizer-v1.0.0-rc.21-darwin-amd64.tar.gz"
+      sha256 "d9b66a3c40f461dcf0ea080032a18d4ea04f60c8205c03390aabf0bd566efa49"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.18/openbao-authorizer-v1.0.0-rc.18-linux-arm64.tar.gz"
-      sha256 "efb11e60713d4ede1aff569ad72dc4b05fc68d4ec76562d24fb8dd24704e3b4c"
+      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.21/openbao-authorizer-v1.0.0-rc.21-linux-arm64.tar.gz"
+      sha256 "9d6aa38879a6b2eeaea80c13dadbc4b2faa959f34885c39a62017d8036d5721b"
     end
 
     on_intel do
-      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.18/openbao-authorizer-v1.0.0-rc.18-linux-amd64.tar.gz"
-      sha256 "4ac5138be57f2d84d8fae8a69225883b5bf30ea514cae3e1b0e73f5f97457893"
+      url "https://github.com/xtruder/openbao-authorizer/releases/download/v1.0.0-rc.21/openbao-authorizer-v1.0.0-rc.21-linux-amd64.tar.gz"
+      sha256 "e3c85191faeb8c5ac6a51c3d9ffe4eab550adb45874d60c4ceead7ae0c730ca9"
     end
   end
 
